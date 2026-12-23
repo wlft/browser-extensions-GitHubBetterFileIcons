@@ -162,6 +162,8 @@ export default defineContentScript({
             'rustfmt.toml': 'rust.svg',
             'rust-toolchain.toml': 'rust.svg',
 
+            'blood': 'blood.svg',
+
             'zig': 'zig.svg',
             'zig.toml': 'zig.svg',
             'zon': 'zig.svg',
