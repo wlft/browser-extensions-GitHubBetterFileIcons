@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.17.0](https://github.com/wlft/browser-extensions-GitHubBetterFileIcons/compare/v0.16.0...v0.17.0) (2026-12-26)
+
+
+### Features
+
+* **icons:** blood ([3ad6253](https://github.com/wlft/browser-extensions-GitHubBetterFileIcons/commit/3ad625379d3211c5536a224b02642236975e5965))
+* **icons:** zuri ([6ac5d34](https://github.com/wlft/browser-extensions-GitHubBetterFileIcons/commit/6ac5d3446fd75bf5fa7fbc8beaca29fc058add01))
+
 ## [0.16.0](https://github.com/wlft/browser-extensions-GitHubBetterFileIcons/compare/v0.15.0...v0.16.0) (2026-11-15)
 
 
