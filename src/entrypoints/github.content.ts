@@ -164,6 +164,9 @@ export default defineContentScript({
 
             'blood': 'blood.svg',
 
+            'zuri': 'zuri.svg',
+            'blade': 'zuri.svg',
+
             'zig': 'zig.svg',
             'zig.toml': 'zig.svg',
             'zon': 'zig.svg',
