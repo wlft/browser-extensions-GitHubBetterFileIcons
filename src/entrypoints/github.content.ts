@@ -23,6 +23,8 @@ export default defineContentScript({
             'python-version': 'py.svg',
             'vpython3': 'py.svg',
 
+            'nim': 'nim.svg',
+
             'java': 'java.svg',
 
             'json': 'json.svg',
