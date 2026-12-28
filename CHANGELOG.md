@@ -1,5 +1,15 @@
 # Changelog
 
+## [0.17.0](https://github.com/wlft/browser-extensions-GitHubBetterFileIcons/compare/v0.16.0...v0.17.0) (2026-12-28)
+
+
+### Features
+
+* **icons:** blood ([3ad6253](https://github.com/wlft/browser-extensions-GitHubBetterFileIcons/commit/3ad625379d3211c5536a224b02642236975e5965))
+* **icons:** nim ([b94f83a](https://github.com/wlft/browser-extensions-GitHubBetterFileIcons/commit/b94f83ae8a4e671187375146c48e1f5134606af6))
+* **icons:** nimble ([e6d476a](https://github.com/wlft/browser-extensions-GitHubBetterFileIcons/commit/e6d476a08105c64cfc42258208c1051b1c3bb11c))
+* **icons:** zuri ([6ac5d34](https://github.com/wlft/browser-extensions-GitHubBetterFileIcons/commit/6ac5d3446fd75bf5fa7fbc8beaca29fc058add01))
+
 ## [0.16.0](https://github.com/wlft/browser-extensions-GitHubBetterFileIcons/compare/v0.15.0...v0.16.0) (2026-11-15)
 
 
