@@ -24,6 +24,7 @@ export default defineContentScript({
             'vpython3': 'py.svg',
 
             'nim': 'nim.svg',
+            'nimble': 'nim.svg',
 
             'java': 'java.svg',
 
